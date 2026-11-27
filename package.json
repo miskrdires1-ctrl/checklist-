@@ -1,0 +1,19 @@
+{
+  "name": "silabs-aderax-tech-checklist",
+  "version": "2.4.0",
+  "description": "Silicon Labs Tech Field Checklist & Handover Web App for Aderax (Computers, Cameras, and Lab Equipments)",
+  "scripts": {
+    "start": "npx serve -l 3000 ."
+  },
+  "keywords": [
+    "silicon-labs",
+    "aderax",
+    "checklist",
+    "field-technician",
+    "cctv",
+    "computers",
+    "lab-equipment"
+  ],
+  "author": "Silicon Labs Tech Team",
+  "license": "MIT"
+}

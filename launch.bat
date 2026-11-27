@@ -1,0 +1,3 @@
+@echo off
+echo Starting Silicon Labs Tech - Aderax Checklist...
+start "" "%~dp0index.html"
