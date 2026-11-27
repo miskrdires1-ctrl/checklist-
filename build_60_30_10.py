@@ -1592,7 +1592,7 @@ create policy "Allow all actions" on public.silabs_school_configurations for all
               <td class="py-2 px-4 text-center">
                 <div class="inline-flex rounded-lg border border-gray-300 p-0.5 bg-gray-100 text-xs">
                   <button type="button" onclick="app.setModuleStatus('${{m.key}}', true)" class="px-2.5 py-1 rounded-md font-bold transition ${{isConfig ? 'bg-[#CCFF00] text-[#0A0A0C] shadow-sm' : 'text-gray-500 hover:text-black'}}">Configured</button>
-                  <button type="button" onclick="app.setModuleStatus('${{m.key}}', false)" class="px-2.5 py-1 rounded-md font-bold transition ${{'!isConfig ? 'bg-white text-black shadow-sm' : 'text-gray-500 hover:text-black'}}">N/A</button>
+                  <button type="button" onclick="app.setModuleStatus('${{m.key}}', false)" class="px-2.5 py-1 rounded-md font-bold transition ${{!isConfig ? 'bg-white text-black shadow-sm' : 'text-gray-500 hover:text-black'}}">N/A</button>
                 </div>
               </td>
               <td class="py-2 px-4">
